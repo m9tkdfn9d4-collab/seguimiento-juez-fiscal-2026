@@ -4,13 +4,28 @@
       "t": 1,
       "tituloPresidencia": "Presidente",
       "tituloSecretaria": "Vocal-secretario",
-      "presidente": "Excma. Sra. doña Pilar Martín Nájera, Fiscal de Sala del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excma. Sra. doña Pilar Martín Nájera, Fiscal de Sala del Tribunal Supremo.",
+        "cargo": "Fiscal de Sala Jefa de la Fiscalía del Tribunal Supremo (Sección Civil)",
+        "tag": "Civil"
+      },
       "vocales": [
         "Ilma. Sra. doña Ana María Galdeano Santamaría, Fiscal.",
         "Ilmo. Sr. don Germán Gutiérrez Vicen, Fiscal.",
-        "Doña María Ángeles García Medina, Magistrada.",
-        "Ilma. Sra. doña Carmen Robles Gil, Magistrada.",
-        "Doña María José Cabezudo Bajo, Catedrática de Universidad del área de Derecho Procesal.",
+        {
+          "nombre": "Doña María Ángeles García Medina, Magistrada.",
+          "cargo": "Magistrada de la Sección 18.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. doña Carmen Robles Gil, Magistrada.",
+          "cargo": "Jefa de la Sección de Selección de la Escuela Judicial (servicios especiales)"
+        },
+        {
+          "nombre": "Doña María José Cabezudo Bajo, Catedrática de Universidad del área de Derecho Procesal.",
+          "cargo": "Catedrática de Derecho Procesal, UNED",
+          "tag": "Procesal"
+        },
         "Don José Antonio Perales Gallego, Abogado del Estado.",
         "Doña Lucía Rodríguez Benavides, Abogada."
       ],
@@ -20,13 +35,33 @@
       "t": 2,
       "tituloPresidencia": "Presidente",
       "tituloSecretaria": "Vocal-Secretaria",
-      "presidente": "Excmo. Sr. Don Andrés Martínez Arrieta, magistrado de la Sala II del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excmo. Sr. Don Andrés Martínez Arrieta, magistrado de la Sala II del Tribunal Supremo.",
+        "cargo": "Presidente de la Sala de lo Penal del Tribunal Supremo",
+        "tag": "Penal"
+      },
       "vocales": [
-        "Ilma. Sra. Doña María del Carmen García de Leaniz Cavalle, magistrada.",
-        "Ilmo. Sr. Don Marcelino Sexmero Iglesias, magistrado.",
-        "Ilmo. Sr. Don Marcelo Juan de Azcárraga Urteaga, fiscal.",
+        {
+          "nombre": "Ilma. Sra. Doña María del Carmen García de Leaniz Cavalle, magistrada.",
+          "cargo": "Magistrada de la Sección 10.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilmo. Sr. Don Marcelino Sexmero Iglesias, magistrado.",
+          "cargo": "Magistrado de la Sección de Instrucción del Tribunal de Instancia de Madrid (plaza n.º 4)",
+          "tag": "Instrucción"
+        },
+        {
+          "nombre": "Ilmo. Sr. Don Marcelo Juan de Azcárraga Urteaga, fiscal.",
+          "cargo": "Fiscal de la Fiscalía Especial Antidroga",
+          "tag": "Antidroga"
+        },
         "Ilmo. Sr. Don Alberto Javier Cobo Reuters, fiscal.",
-        "Don Agustín Pérez Cruz Martín, catedrático.",
+        {
+          "nombre": "Don Agustín Pérez Cruz Martín, catedrático.",
+          "cargo": "Catedrático de Derecho Procesal, Universidad de Oviedo",
+          "tag": "Procesal"
+        },
         "Don Pablo Fernández Ruiz, abogado del Estado.",
         "Doña Maite Abadia Buil, abogada."
       ],
@@ -36,13 +71,28 @@
       "t": 3,
       "tituloPresidencia": "Presidente",
       "tituloSecretaria": "Vocal-Secretaria",
-      "presidente": "Excmo. Sr. Don José María Caballero Sánchez-Izquierdo, Fiscal de la fiscalía del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excmo. Sr. Don José María Caballero Sánchez-Izquierdo, Fiscal de la fiscalía del Tribunal Supremo.",
+        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+      },
       "vocales": [
         "Ilmo. Sr. Don José Miguel Alonso Carbajo, fiscal.",
         "Ilmo. Sr. Don Lorenzo Raimundo Bernal Marsalla, fiscal.",
-        "Ilma. Sra. María Ángeles Velasco García, magistrada.",
-        "Ilma. Sra. Elena O'Connor Oliveros, magistrada.",
-        "Don Javier Gustavo Fernández Teruelo Núñez, catedrático.",
+        {
+          "nombre": "Ilma. Sra. María Ángeles Velasco García, magistrada.",
+          "cargo": "Magistrada de la Sección 24.ª de la Audiencia Provincial de Madrid (familia y capacidad)",
+          "tag": "Familia"
+        },
+        {
+          "nombre": "Ilma. Sra. Elena O'Connor Oliveros, magistrada.",
+          "cargo": "Magistrada de la Sección Civil del Tribunal de Instancia de Madrid (plaza n.º 32)",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Don Javier Gustavo Fernández Teruelo Núñez, catedrático.",
+          "cargo": "Catedrático de Derecho Penal, CUNEF Universidad",
+          "tag": "Penal"
+        },
         "Don Julio José Díez Menéndez, abogado del Estado.",
         "Doña Antonia Rodríguez Fernández, abogada."
       ],
@@ -52,13 +102,36 @@
       "t": 4,
       "tituloPresidencia": "Presidente",
       "tituloSecretaria": "Vocal-Secretaria",
-      "presidente": "Excmo. Sr. Don Isaac Merino Jara, magistrado de la Sala III Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excmo. Sr. Don Isaac Merino Jara, magistrado de la Sala III Tribunal Supremo.",
+        "cargo": "Magistrado de la Sección Segunda de la Sala de lo Contencioso-Administrativo del Tribunal Supremo",
+        "tag": "Tributario"
+      },
       "vocales": [
-        "Ilma. Sra. Doña María Teresa Santos Gutiérrez, magistrada.",
-        "Ilmo. Sr. Doña Concepción Jerez García, magistrada.",
-        "Ilma. Sra. Doña María Luisa de la Hoz García, Fiscal.",
-        "Ilmo. Sr. Don Emilio Manuel Miró Rodríguez, fiscal.",
-        "Doña María Sonia Calaza López, catedrática.",
+        {
+          "nombre": "Ilma. Sra. Doña María Teresa Santos Gutiérrez, magistrada.",
+          "cargo": "Magistrada de la Sección 11.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilmo. Sr. Doña Concepción Jerez García, magistrada.",
+          "cargo": "Magistrada de la Sección de Instrucción del Tribunal de Instancia de Madrid (plaza n.º 26)",
+          "tag": "Instrucción"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña María Luisa de la Hoz García, Fiscal.",
+          "cargo": "Teniente Fiscal de la Fiscalía del Tribunal de Cuentas",
+          "tag": "Cuentas"
+        },
+        {
+          "nombre": "Ilmo. Sr. Don Emilio Manuel Miró Rodríguez, fiscal.",
+          "cargo": "Fiscal de la Fiscalía de la Audiencia Nacional"
+        },
+        {
+          "nombre": "Doña María Sonia Calaza López, catedrática.",
+          "cargo": "Catedrática de Derecho Procesal, UNED",
+          "tag": "Procesal"
+        },
         "Doña Carmen Ruiz de las Morenas, abogada del Estado.",
         "Don Daniel Berzosa López, abogado."
       ],
@@ -68,13 +141,31 @@
       "t": 5,
       "tituloPresidencia": "Presidenta",
       "tituloSecretaria": "Vocal-Secretaria",
-      "presidente": "Excmo. Sr. Don Francisco Javier Muñoz Cuesta, Fiscal de la Fiscalía del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excmo. Sr. Don Francisco Javier Muñoz Cuesta, Fiscal de la Fiscalía del Tribunal Supremo.",
+        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+      },
       "vocales": [
-        "Ilma. Sra. Doña Olga Emma Sánchez Gómez, fiscal.",
+        {
+          "nombre": "Ilma. Sra. Doña Olga Emma Sánchez Gómez, fiscal.",
+          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+        },
         "Ilmo. Sr. Don Fernando Bermejo Monje, fiscal.",
-        "Ilma. Sra. Doña Ana María Olalla Camarero, magistrada.",
-        "Ilma. Sra. Doña Miren Nekane Yagüe Egaña, magistrada.",
-        "Don José Manuel Chozas Alonso, catedrático.",
+        {
+          "nombre": "Ilma. Sra. Doña Ana María Olalla Camarero, magistrada.",
+          "cargo": "Magistrada de la Sección 12.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña Miren Nekane Yagüe Egaña, magistrada.",
+          "cargo": "Magistrada de la Sección Civil del Tribunal de Instancia de Madrid (plaza n.º 61)",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Don José Manuel Chozas Alonso, catedrático.",
+          "cargo": "Catedrático de Derecho Procesal, Universidad Complutense de Madrid",
+          "tag": "Procesal"
+        },
         "Don Jaime Antonio Serrano Moreno, abogado del Estado.",
         "Don Pedro Colina Oquendo, abogado."
       ],
@@ -84,13 +175,29 @@
       "t": 6,
       "tituloPresidencia": "Presidenta",
       "tituloSecretaria": "Vocal-Secretaria",
-      "presidente": "Excma. Sra. Doña Ana María Orellana Cano, magistrada de la Sala IV del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excma. Sra. Doña Ana María Orellana Cano, magistrada de la Sala IV del Tribunal Supremo.",
+        "cargo": "Magistrada de la Sala de lo Social del Tribunal Supremo",
+        "tag": "Social"
+      },
       "vocales": [
-        "Ilmo. Sr. Don Francisco Javier Peñas Gil, magistrado.",
-        "Ilma. Sra. Doña María José Lorena Ochoa Vizcaíno, magistrada.",
+        {
+          "nombre": "Ilmo. Sr. Don Francisco Javier Peñas Gil, magistrado.",
+          "cargo": "Magistrado de la Sección 13.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña María José Lorena Ochoa Vizcaíno, magistrada.",
+          "cargo": "Magistrada de la Sección Civil del Tribunal de Instancia de Madrid (plaza n.º 44)",
+          "tag": "Civil"
+        },
         "Ilmo. Sr. Don Francisco Manuel García Ingelmo, fiscal.",
         "Ilma. Sra. Doña Concepción López-Yuste Padial, fiscal.",
-        "Doña Susana Quicios Molina, catedrática.",
+        {
+          "nombre": "Doña Susana Quicios Molina, catedrática.",
+          "cargo": "Catedrática de Derecho Civil, Universidad Autónoma de Madrid",
+          "tag": "Civil"
+        },
         "Don Luis de la Vallina Martínez de la Vega, abogado del Estado.",
         "Don José María Girón Sampayo, abogado."
       ],
@@ -100,13 +207,32 @@
       "t": 7,
       "tituloPresidencia": "Presidenta",
       "tituloSecretaria": "Vocal-Secretario",
-      "presidente": "Excma. Sr. Doña Rosa María Pérez Martínez, fiscal de la Fiscalía del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excma. Sr. Doña Rosa María Pérez Martínez, fiscal de la Fiscalía del Tribunal Supremo.",
+        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo (Sección Civil)",
+        "tag": "Civil"
+      },
       "vocales": [
-        "Ilma. Sra. Asunción Gómez Martín, fiscal.",
+        {
+          "nombre": "Ilma. Sra. Asunción Gómez Martín, fiscal.",
+          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+        },
         "Ilma. Sra. Doña Alma María Conde Ruiz, fiscal.",
-        "Ilma. Sra. Doña María del Mar Cabrejas Guijarro, magistrada.",
-        "Ilma. Sra. Doña María Jesús Vegas Torres, magistrada.",
-        "Don Antonio López Castillo, catedrático.",
+        {
+          "nombre": "Ilma. Sra. Doña María del Mar Cabrejas Guijarro, magistrada.",
+          "cargo": "Magistrada de la Sección 21.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña María Jesús Vegas Torres, magistrada.",
+          "cargo": "Magistrada de la Sección 3.ª de la Sala de lo Contencioso-Administrativo de la Audiencia Nacional",
+          "tag": "Contencioso"
+        },
+        {
+          "nombre": "Don Antonio López Castillo, catedrático.",
+          "cargo": "Catedrático de Derecho Constitucional, Universidad Autónoma de Madrid",
+          "tag": "Constitucional"
+        },
         "Don Gabriel López Samanes, abogado del Estado.",
         "Don Jesús Jiménez Gómez, abogado."
       ],
@@ -116,13 +242,36 @@
       "t": 8,
       "tituloPresidencia": "Presidente",
       "tituloSecretaria": "Vocal-Secretario",
-      "presidente": "Excmo. Sr. Don Celso Rodríguez Padrón, magistrado de la Sala V del Tribunal Supremo.",
+      "presidente": {
+        "nombre": "Excmo. Sr. Don Celso Rodríguez Padrón, magistrado de la Sala V del Tribunal Supremo.",
+        "cargo": "Magistrado de la Sala de lo Militar del Tribunal Supremo",
+        "tag": "Militar"
+      },
       "vocales": [
-        "Ilma. Sra. Doña Milagros Aparicio Avendaño, magistrada.",
-        "Ilma. Sra. Doña María Begoña Álvarez García, magistrada.",
-        "Ilma. Sra. Doña Ana Elena García Merino, fiscal.",
-        "Ilmo. Sr. Don Julián Salto Torres, fiscal.",
-        "Doña Mónica Herranz Ballesteros catedrática.",
+        {
+          "nombre": "Ilma. Sra. Doña Milagros Aparicio Avendaño, magistrada.",
+          "cargo": "Magistrada de la Sección 11.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña María Begoña Álvarez García, magistrada.",
+          "cargo": "Magistrada de la Sección 11.ª de la Audiencia Provincial de Madrid",
+          "tag": "Civil"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña Ana Elena García Merino, fiscal.",
+          "cargo": "Fiscal de la Fiscalía Provincial de Madrid"
+        },
+        {
+          "nombre": "Ilmo. Sr. Don Julián Salto Torres, fiscal.",
+          "cargo": "Fiscal de la Sección de Delitos Económicos de la Fiscalía Provincial de Madrid",
+          "tag": "Económicos"
+        },
+        {
+          "nombre": "Doña Mónica Herranz Ballesteros catedrática.",
+          "cargo": "Catedrática de Derecho Internacional Privado, UNED",
+          "tag": "DIP"
+        },
         "Don Manuel Luque Romero, abogado del Estado.",
         "Don Ignacio de Luis Otero, abogado."
       ],
