@@ -118,7 +118,16 @@ footer{margin-top:24px;color:var(--muted);font-size:12px}
 .comp-card li{font-size:14px;line-height:1.45;padding:5px 0 5px 12px;border-left:2px solid var(--line);margin:0 0 3px}
 .comp-card li.pres{border-left-color:var(--accent)}
 .comp-detail{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--muted);font-weight:400}
-.comp-tag{display:inline-block;margin-left:6px;background:var(--accent-soft);color:var(--accent);font-size:10px;font-weight:600;padding:1px 6px;border-radius:999px;letter-spacing:.02em;vertical-align:1px;text-transform:none}
+.comp-tag{display:inline-block;margin-left:6px;background:#f3f4f6;color:#374151;font-size:10px;font-weight:600;padding:1px 6px;border-radius:999px;letter-spacing:.02em;vertical-align:1px;text-transform:none}
+.comp-tag-penal{background:#fee2e2;color:#991b1b}
+.comp-tag-procesal{background:#fef3c7;color:#854d0e}
+.comp-tag-civil{background:#dbeafe;color:#1e40af}
+.comp-tag-social{background:#d1fae5;color:#065f46}
+.comp-tag-contencioso{background:#ede9fe;color:#5b21b6}
+.comp-tag-militar{background:#eef0e4;color:#3f4a2e}
+.comp-tag-constitucional{background:#ffedd5;color:#9a3412}
+.comp-tag-dip{background:#cffafe;color:#155e75}
+.comp-tag-cuentas{background:#f3e8e0;color:#7c2d12}
 .comp-mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 16px}
 .comp-mini h2{font-size:15px;margin:0 0 10px}
 .comp-link{display:inline-block;margin:8px 0 0;padding:0;border:0;background:none;font:inherit;font-size:13px;color:var(--accent);cursor:pointer}
@@ -608,7 +617,8 @@ function htmlMember(m){
   const nombre = esc(m.nombre||'');
   if(!m.cargo && !m.tag) return nombre;
   const cargo = m.cargo ? esc(m.cargo) : '';
-  const tag = m.tag ? `<span class="comp-tag">${esc(m.tag)}</span>` : '';
+  const tagGroup = ({Penal:'penal',Instrucción:'penal',Antidroga:'penal','Económicos':'penal',Procesal:'procesal',Civil:'civil',Familia:'civil',Social:'social',Contencioso:'contencioso',Tributario:'contencioso',Militar:'militar',Constitucional:'constitucional',DIP:'dip',Cuentas:'cuentas'})[m.tag];
+  const tag = m.tag ? `<span class="comp-tag${tagGroup?' comp-tag-'+tagGroup:''}">${esc(m.tag)}</span>` : '';
   return `${nombre}<span class="comp-detail">${cargo}${tag}</span>`;
 }
 function htmlCompCard(tr, mini){
