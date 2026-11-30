@@ -6,12 +6,23 @@
       "tituloSecretaria": "Vocal-secretario",
       "presidente": {
         "nombre": "Excma. Sra. doña Pilar Martín Nájera, Fiscal de Sala del Tribunal Supremo.",
-        "cargo": "Fiscal de Sala Jefa de la Fiscalía del Tribunal Supremo (Sección Civil)",
-        "tag": "Civil"
+        "cargo": "Fiscal de Sala Jefa de la Fiscalía del Tribunal Supremo (Sección Civil); fue Fiscal de Sala contra la Violencia sobre la Mujer (2015-2021)",
+        "tags": [
+          "Civil",
+          "Penal"
+        ]
       },
       "vocales": [
-        "Ilma. Sra. doña Ana María Galdeano Santamaría, Fiscal.",
-        "Ilmo. Sr. don Germán Gutiérrez Vicen, Fiscal.",
+        {
+          "nombre": "Ilma. Sra. doña Ana María Galdeano Santamaría, Fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
+        {
+          "nombre": "Ilmo. Sr. don Germán Gutiérrez Vicen, Fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Doña María Ángeles García Medina, Magistrada.",
           "cargo": "Magistrada de la Sección 18.ª de la Audiencia Provincial de Madrid",
@@ -56,7 +67,11 @@
           "cargo": "Fiscal de la Fiscalía Especial Antidroga",
           "tag": "Antidroga"
         },
-        "Ilmo. Sr. Don Alberto Javier Cobo Reuters, fiscal.",
+        {
+          "nombre": "Ilmo. Sr. Don Alberto Javier Cobo Reuters, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Don Agustín Pérez Cruz Martín, catedrático.",
           "cargo": "Catedrático de Derecho Procesal, Universidad de Oviedo",
@@ -73,11 +88,20 @@
       "tituloSecretaria": "Vocal-Secretaria",
       "presidente": {
         "nombre": "Excmo. Sr. Don José María Caballero Sánchez-Izquierdo, Fiscal de la fiscalía del Tribunal Supremo.",
-        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo",
+        "tag": "Penal"
       },
       "vocales": [
-        "Ilmo. Sr. Don José Miguel Alonso Carbajo, fiscal.",
-        "Ilmo. Sr. Don Lorenzo Raimundo Bernal Marsalla, fiscal.",
+        {
+          "nombre": "Ilmo. Sr. Don José Miguel Alonso Carbajo, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
+        {
+          "nombre": "Ilmo. Sr. Don Lorenzo Raimundo Bernal Marsalla, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Ilma. Sra. María Ángeles Velasco García, magistrada.",
           "cargo": "Magistrada de la Sección 24.ª de la Audiencia Provincial de Madrid (familia y capacidad)",
@@ -121,11 +145,15 @@
         {
           "nombre": "Ilma. Sra. Doña María Luisa de la Hoz García, Fiscal.",
           "cargo": "Teniente Fiscal de la Fiscalía del Tribunal de Cuentas",
-          "tag": "Cuentas"
+          "tags": [
+            "Cuentas",
+            "Penal"
+          ]
         },
         {
           "nombre": "Ilmo. Sr. Don Emilio Manuel Miró Rodríguez, fiscal.",
-          "cargo": "Fiscal de la Fiscalía de la Audiencia Nacional"
+          "cargo": "Fiscal de la Fiscalía de la Audiencia Nacional",
+          "tag": "Penal"
         },
         {
           "nombre": "Doña María Sonia Calaza López, catedrática.",
@@ -143,14 +171,20 @@
       "tituloSecretaria": "Vocal-Secretaria",
       "presidente": {
         "nombre": "Excmo. Sr. Don Francisco Javier Muñoz Cuesta, Fiscal de la Fiscalía del Tribunal Supremo.",
-        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+        "cargo": "Fiscal de la Fiscalía del Tribunal Supremo",
+        "tag": "Penal"
       },
       "vocales": [
         {
           "nombre": "Ilma. Sra. Doña Olga Emma Sánchez Gómez, fiscal.",
-          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo",
+          "tag": "Penal"
         },
-        "Ilmo. Sr. Don Fernando Bermejo Monje, fiscal.",
+        {
+          "nombre": "Ilmo. Sr. Don Fernando Bermejo Monje, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Ilma. Sra. Doña Ana María Olalla Camarero, magistrada.",
           "cargo": "Magistrada de la Sección 12.ª de la Audiencia Provincial de Madrid",
@@ -191,8 +225,16 @@
           "cargo": "Magistrada de la Sección Civil del Tribunal de Instancia de Madrid (plaza n.º 44)",
           "tag": "Civil"
         },
-        "Ilmo. Sr. Don Francisco Manuel García Ingelmo, fiscal.",
-        "Ilma. Sra. Doña Concepción López-Yuste Padial, fiscal.",
+        {
+          "nombre": "Ilmo. Sr. Don Francisco Manuel García Ingelmo, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
+        {
+          "nombre": "Ilma. Sra. Doña Concepción López-Yuste Padial, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Doña Susana Quicios Molina, catedrática.",
           "cargo": "Catedrática de Derecho Civil, Universidad Autónoma de Madrid",
@@ -210,14 +252,22 @@
       "presidente": {
         "nombre": "Excma. Sr. Doña Rosa María Pérez Martínez, fiscal de la Fiscalía del Tribunal Supremo.",
         "cargo": "Fiscal de la Fiscalía del Tribunal Supremo (Sección Civil)",
-        "tag": "Civil"
+        "tags": [
+          "Civil",
+          "Penal"
+        ]
       },
       "vocales": [
         {
           "nombre": "Ilma. Sra. Asunción Gómez Martín, fiscal.",
-          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo"
+          "cargo": "Fiscal de la Fiscalía del Tribunal Supremo",
+          "tag": "Penal"
         },
-        "Ilma. Sra. Doña Alma María Conde Ruiz, fiscal.",
+        {
+          "nombre": "Ilma. Sra. Doña Alma María Conde Ruiz, fiscal.",
+          "cargo": "Fiscal",
+          "tag": "Penal"
+        },
         {
           "nombre": "Ilma. Sra. Doña María del Mar Cabrejas Guijarro, magistrada.",
           "cargo": "Magistrada de la Sección 21.ª de la Audiencia Provincial de Madrid",
@@ -260,7 +310,8 @@
         },
         {
           "nombre": "Ilma. Sra. Doña Ana Elena García Merino, fiscal.",
-          "cargo": "Fiscal de la Fiscalía Provincial de Madrid"
+          "cargo": "Fiscal de la Fiscalía Provincial de Madrid",
+          "tag": "Penal"
         },
         {
           "nombre": "Ilmo. Sr. Don Julián Salto Torres, fiscal.",

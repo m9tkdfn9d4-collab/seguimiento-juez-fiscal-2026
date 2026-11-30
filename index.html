@@ -615,10 +615,11 @@ function htmlMember(m){
   if(m==null) return '';
   if(typeof m==='string') return esc(m);
   const nombre = esc(m.nombre||'');
-  if(!m.cargo && !m.tag) return nombre;
+  const tags = Array.isArray(m.tags) ? m.tags : (m.tag ? [m.tag] : []);
+  if(!m.cargo && !tags.length) return nombre;
   const cargo = m.cargo ? esc(m.cargo) : '';
-  const tagGroup = ({Penal:'penal',Instrucción:'penal',Antidroga:'penal','Económicos':'penal',Procesal:'procesal',Civil:'civil',Familia:'civil',Social:'social',Contencioso:'contencioso',Tributario:'contencioso',Militar:'militar',Constitucional:'constitucional',DIP:'dip',Cuentas:'cuentas'})[m.tag];
-  const tag = m.tag ? `<span class="comp-tag${tagGroup?' comp-tag-'+tagGroup:''}">${esc(m.tag)}</span>` : '';
+  const tagGroupMap = {Penal:'penal',Instrucción:'penal',Antidroga:'penal','Económicos':'penal',Procesal:'procesal',Civil:'civil',Familia:'civil',Social:'social',Contencioso:'contencioso',Tributario:'contencioso',Militar:'militar',Constitucional:'constitucional',DIP:'dip',Cuentas:'cuentas'};
+  const tag = tags.map(t=>{const g=tagGroupMap[t];return `<span class="comp-tag${g?' comp-tag-'+g:''}">${esc(t)}</span>`;}).join('');
   return `${nombre}<span class="comp-detail">${cargo}${tag}</span>`;
 }
 function htmlCompCard(tr, mini){
