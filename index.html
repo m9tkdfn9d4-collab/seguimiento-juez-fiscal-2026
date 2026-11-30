@@ -618,7 +618,7 @@ function htmlMember(m){
   const tags = Array.isArray(m.tags) ? m.tags : (m.tag ? [m.tag] : []);
   if(!m.cargo && !tags.length) return nombre;
   const cargo = m.cargo ? esc(m.cargo) : '';
-  const tagGroupMap = {Penal:'penal',Instrucción:'penal',Antidroga:'penal','Económicos':'penal',Procesal:'procesal',Civil:'civil',Familia:'civil',Social:'social',Contencioso:'contencioso',Tributario:'contencioso',Militar:'militar',Constitucional:'constitucional',DIP:'dip',Cuentas:'cuentas'};
+  const tagGroupMap = {Penal:'penal',Instrucción:'penal',Antidroga:'penal','Económicos':'penal',Procesal:'procesal',Civil:'civil',Familia:'civil',Social:'social',Contencioso:'contencioso','Contencioso-administrativo':'contencioso',Tributario:'contencioso',Militar:'militar',Constitucional:'constitucional',DIP:'dip',Cuentas:'cuentas'};
   const tag = tags.map(t=>{const g=tagGroupMap[t];return `<span class="comp-tag${g?' comp-tag-'+g:''}">${esc(t)}</span>`;}).join('');
   return `${nombre}<span class="comp-detail">${cargo}${tag}</span>`;
 }
